@@ -1,0 +1,132 @@
+
+body {
+  --s: 150px; /* control the size*/
+  --c1: #f7d2a1;
+  --c2: #05057e;
+  
+  --_g: 
+     var(--c1) 0%  5% ,var(--c2) 6%  15%,var(--c1) 16% 25%,var(--c2) 26% 35%,var(--c1) 36% 45%,
+     var(--c2) 46% 55%,var(--c1) 56% 65%,var(--c2) 66% 75%,var(--c1) 76% 85%,var(--c2) 86% 95%,
+     #0000 96%;
+  background:
+    radial-gradient(50% 50% at 100% 0,var(--_g)),
+    radial-gradient(50% 50% at 0 100%,var(--_g)),
+    radial-gradient(50% 50%,var(--_g)),
+    radial-gradient(50% 50%,var(--_g)) calc(var(--s)/2) calc(var(--s)/2)
+    var(--c1);
+  background-size: var(--s) var(--s);
+}
+
+body {
+    display: grid;
+    margin: 0;
+    background-color:#fff;
+    min-height: 115vh;
+    grid-template-areas: 
+    "title title title"
+    ". info ." 
+    "motive motive motive" 
+    "message message message";
+    padding: 7.5%;
+}
+
+header {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #05057e;
+    text-decoration:underline overline;
+    grid-area: title;
+    border-style: solid;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    justify-self: center;
+    text-align: center;
+    background-color:#f7d2a1;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#grid{
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+}
+#info{
+    grid-area: info;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+    color: #05057e;
+    background-color:#f7d2a1;
+    background-size: contain;
+    border-radius: 10px;
+    border-style: solid; 
+    margin:5px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    padding: 8px;
+}
+
+.header2 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   text-align: center;
+   color: #05057e;
+   justify-self: center;
+   grid-area: motive;
+   border-style: solid;
+   background-color:#f7d2a1;
+   border-radius: 10px;
+   padding: 4px;
+} 
+
+#motive{
+    grid-area: motive;
+    display: flex;
+    color: #05057e;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    flex-direction: column;
+    text-align: center;
+    background-size: cover;
+    border-style: solid;
+    background-color:#f7d2a1;
+    border-radius: 10px;
+    margin: 4px;
+    margin-bottom: 20px;
+    padding: 8px;
+
+}
+
+.header3{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   text-align: center;
+   color: #05057e;
+   border-style: solid;
+   justify-self: center;
+   grid-area: motive;
+   background-color:#f7d2a1;
+   border-radius: 10px;
+   margin: 4px;
+   padding: 4px;
+}
+
+#message {
+    grid-area: message;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #05057e;
+    font-weight: bold;
+    margin-top: 20px;
+    border-style: solid;
+    margin-bottom: 20px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-self: center;
+    background-color:#f7d2a1;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+
+

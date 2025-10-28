@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleformulaire.css">
+    <title>Formulaire</title>
+</head>
+<body>
+    <header class="header">
+        <h1>Formulaire de Contact</h1>
+    </header>
+    <section id="grid">
+        <form>
+            <div id="info">
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" placeholder="Ex: Justin" required>
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" placeholder="Ex: Verre" required>
+                <label for="email">Email Adress:</label>
+                <input type="email" id="email" name="email" placeholder="Ex: verre_3.5@gmail.com" pattern="^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$">
+                <label for="birthdate">Birthdate:</label>
+                <input type="date" id="birthdate" name="birthdate"><br>
+            </div>
+            <h2 class="header2">Motive:</h2>
+            <div id="motive">
+            <label for="motive0">New Functionality</label>
+            <input type="checkbox" id="motive0" name="motive0" value="New">
+            
+            <label for="motive1">Report a bug</label>
+            <input type="checkbox" id="motive1" name="motive1" value="Bug">
+            
+            <label for="motive2">Installation request</label>
+            <input type="checkbox" id="motive2" name="motive2" value="Installation">
+            
+            <label for="motive3">Other</label>
+            <input type="checkbox" id="motive3" name="motive3" value="Other">
+            </div>
+        
+    
+
+   
+            <h2 class="header3">Message:</h2>
+            <div id="message">
+                <textarea name="message" id="msg" rows="10" cols="150" required></textarea><br>
+
+                <label for="validation">I accept the conditions of utilisation</label>
+                <input type="checkbox" id="validation" name="validation" value="condition" required>
+                <label for="validation1">I would like to subscribe to the newsletter</label>
+                <input  type="checkbox" id="validation1" name="validation1" value="condition1">
+                <div>
+                <input  type="submit" value="Send">
+                <input  type="reset" value="Erase">
+                </div>
+            </div>
+        </form>
+    </section>
+    
+</body>
+</html>
